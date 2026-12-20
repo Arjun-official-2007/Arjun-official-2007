@@ -1,17 +1,12 @@
 <div align="center">
 
-```txt
- █████╗ ██████╗      ██╗██╗   ██╗███╗   ██╗
-██╔══██╗██╔══██╗     ██║██║   ██║████╗  ██║
-███████║██████╔╝     ██║██║   ██║██╔██╗ ██║
-██╔══██║██╔══██╗██   ██║██║   ██║██║╚██╗██║
-██║  ██║██║  ██║╚█████╔╝╚██████╔╝██║ ╚████║
-╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝  ╚═════╝ ╚═╝  ╚═══╝
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=ARJUN&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20HackZen'26%20Winner&descSize=22&descAlignY=60" width="100%" />
 
-### 🛠️ Full-Stack Developer · Open to Internships
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=6366F1&center=true&vCenter=true&width=800&height=60&lines=Building+real+apps%2C+not+just+tutorials.;React+%2B+Next.js+%2B+TypeScript;FastAPI+%2B+PostgreSQL;HackZen'26+Winner+🏆;Ship+fast.+Improve+always.+🚀)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=700&height=60&lines=Building+real+apps%2C+not+just+tutorials.;React+%2B+Next.js+%2B+TypeScript;FastAPI+%2B+PostgreSQL;HackZen'26+Winner+%F0%9F%8F%86;Ship+fast.+Improve+always.+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
 <br>
 
