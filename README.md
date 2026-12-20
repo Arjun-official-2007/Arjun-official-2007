@@ -1,6 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=ARJUN&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20HackZen'26%20Winner&descSize=22&descAlignY=60" width="100%" />
+```txt
+                                         █████╗ ██████╗      ██╗██╗   ██╗███╗   ██╗
+                                        ██╔══██╗██╔══██╗     ██║██║   ██║████╗  ██║
+                                        ███████║██████╔╝     ██║██║   ██║██╔██╗ ██║
+                                        ██╔══██║██╔══██╗██   ██║██║   ██║██║╚██╗██║
+                                        ██║  ██║██║  ██║╚█████╔╝╚██████╔╝██║ ╚████║
+                                        ╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝  ╚═════╝ ╚═╝  ╚═══╝
+```
+
+### 🛠️ Full-Stack Developer · Open to Internships
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -125,7 +134,7 @@ A government procurement platform with **5 role-based portals** (admin, officer,
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Arjun-official-2007&theme=tokyonight&hide_border=true" />
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com/?user=Arjun-official-2007&theme=tokyonight&hide_border=true&timezone=Asia/Kolkata&border_radius=12" alt="GitHub Streak" /></a>
 
 </div>
 
