@@ -65,7 +65,7 @@ A credit platform that ties every AI agent to an accountable human using **Ed255
 </td>
     <td width="50%" valign="top">
 
-### 🏛️ ProvingGround
+### 🏛️ LaunchTender
 **Outcome-based procurement for government startup pilots** · *Smart India Hackathon 2025*
 
 A government procurement platform with **5 role-based portals** (admin, officer, startup, evaluator, independent evaluator). Built in a 6-person team.
