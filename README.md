@@ -46,7 +46,7 @@ I build full-stack web apps with **React, Next.js, TypeScript, Python and Postgr
   <tr>
     <td width="50%" valign="top">
 
-### 🏆 Tether
+### 🏆 Broke-Bot
 **Credit infrastructure for AI agents** · *HackZen'26 – 1st Place*
 
 A credit platform that ties every AI agent to an accountable human using **Ed25519-signed credentials**, re-verified on every request.
